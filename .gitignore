@@ -1,0 +1,21 @@
+.venv/
+.cache/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Runtime databases, datasets, and generated assets
+database/*.db
+datasets/recommendation/
+assets/indices/
+assets/uploads/
+assets/avatars/
+assets/garments/mgn_preview/
+Multi-Garmentdataset/
+Multi-Garmentdataset_02/

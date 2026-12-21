@@ -1,0 +1,39 @@
+# TRY ON Platform — Phase B & Core Dependencies (Python 3.12 Windows + CUDA)
+# Install PyTorch CUDA first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+pydantic>=2.9.0
+pydantic[email]>=2.9.0
+pydantic-settings>=2.6.0
+sqlalchemy>=2.0.35
+psycopg[binary]>=3.2.0
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.1,<4.3.0
+
+# AI / ML & Recommendation
+open-clip-torch>=2.29.0
+faiss-cpu>=1.9.0
+scikit-learn>=1.5.2
+pandas>=2.2.3
+numpy>=1.26.4,<2.3.0
+pillow>=10.4.0
+opencv-python-headless>=4.10.0.84
+tqdm>=4.66.5
+
+# Dataset acquisition (optional fallback if user downloads via script)
+huggingface-hub>=0.26.0
+kagglehub>=0.3.4
+
+# CV & 3D Avatar Generation (Phase C)
+mediapipe>=0.10.21
+anny>=0.6.0
+trimesh>=4.5.0
+pygltflib>=1.16.0
+
+# Testing
+pytest>=8.3.3
+httpx>=0.27.2
